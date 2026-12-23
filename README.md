@@ -1,5 +1,7 @@
 # StreamGuard
 
+Free, open-source hobby project. No affiliation.
+
 > A generic Fire TV streaming/video quota guard. Monitors any configured streaming app — Netflix, Prime Video, Disney+, Hulu, Plex, and more — and blocks it outside your schedule or after your daily quota is used up.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
